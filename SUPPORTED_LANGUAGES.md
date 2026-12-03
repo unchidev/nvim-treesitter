@@ -36,6 +36,7 @@ Language | Tier | Queries
 [cairo](https://github.com/tree-sitter-grammars/tree-sitter-cairo) | unstable | `HFIJL`
 [capnp](https://github.com/tree-sitter-grammars/tree-sitter-capnp) | unstable | `HFIJL`
 [chatito](https://github.com/tree-sitter-grammars/tree-sitter-chatito) | unstable | `HFIJL`
+[chordpro](https://github.com/koedame/chordsketch) | unstable | `HFI  `
 [circom](https://github.com/Decurity/tree-sitter-circom) | unstable | `HF JL`
 [clojure](https://github.com/sogaiu/tree-sitter-clojure) | unstable | `HF JL`
 [cmake](https://github.com/uyha/tree-sitter-cmake) | unstable | `HFIJ `

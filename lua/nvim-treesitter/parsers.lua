@@ -187,6 +187,14 @@ return {
     },
     tier = 2,
   },
+  chordpro = {
+    install_info = {
+      location = 'packages/tree-sitter-chordpro',
+      revision = '89ce596d9467993740ad969c440c6413c4ca8e97',
+      url = 'https://github.com/koedame/chordsketch',
+    },
+    tier = 2,
+  },
   circom = {
     install_info = {
       revision = '2b08e767722ba5474f5ae1d10158f78956602e2a',
